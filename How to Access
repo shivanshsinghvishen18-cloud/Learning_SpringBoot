@@ -1,0 +1,4 @@
+upon running the main()
+open
+http://localhost:8080/user
+in your browser
